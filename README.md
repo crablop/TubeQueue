@@ -2,6 +2,8 @@
 
 A YouTube download manager for Windows, in the style of JDownloader 2. Paste links, build a queue, and TubeQueue sorts everything into folders. It is built on [yt-dlp](https://github.com/yt-dlp/yt-dlp).
 
+![The Downloads tab, with videos downloading, waiting and finished](images/downloads.png)
+
 ## Download
 
 1. Install [Python](https://www.python.org/downloads/windows/), 64-bit, 3.10 or newer.
@@ -20,11 +22,15 @@ Windows may say "Windows protected your PC" because the app isn't signed. If you
 - Optionally picks up YouTube links as you copy them
 - Skips videos you have already downloaded when you add a channel or playlist
 
+![Choosing which videos to take from a channel](images/choose-videos.png)
+
 ### Following channels
 - Follow a channel from its link, its @name or any of its videos
 - New uploads are listed on the Channels tab, ready to download or skip
 - Checks every 3, 6, 12 or 24 hours, or only when asked
 - Can download new uploads by itself
+
+![The Channels tab, listing new uploads from followed channels](images/channels.png)
 
 ### Downloading
 - Quality from 480p to 4K, best available, or audio only as MP3 or M4A
@@ -48,6 +54,8 @@ Windows may say "Windows protected your PC" because the app isn't signed. If you
 - Undo for adding and removing
 - Keeps downloading from an icon by the clock when the window is closed
 - Fits half or a third of a wide screen
+
+The channels and videos in these pictures are made up.
 
 ## Shortcuts
 
