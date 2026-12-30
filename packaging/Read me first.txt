@@ -1,0 +1,29 @@
+TubeQueue - YouTube download manager
+
+BEFORE YOU START
+1. Install Python (free) from https://www.python.org/downloads/windows/
+   Any 64-bit version from 3.10 up works.
+2. Unzip this folder first. Don't run TubeQueue from inside the zip.
+
+FIRST RUN
+- Double-click TubeQueue.exe.
+- Windows may say "Windows protected your PC", because the app isn't signed.
+  If you trust the person who sent it, click More info, then Run anyway.
+- It downloads what it needs (about 85 MB). This happens once.
+
+USING IT
+- Paste YouTube links, click Add to queue, then Start queue.
+- Videos go to Downloads\TubeQueue, sorted by channel, with Shorts in their own folder.
+- Double-click a finished video to play it. Right-click it to show it in its folder.
+- Right-click for more: download now, move, change quality, copy links.
+- Speed limit and 'When all done' are at the bottom right.
+- The Channels tab follows channels and lists their new uploads.
+- Settings has dark mode, a schedule, subtitles, thumbnails and file names.
+- If downloads stop working, click Update engine and reopen the app.
+
+TO REMOVE IT
+Delete TubeQueue.exe and these two folders (paste each into File Explorer's address bar):
+  %LOCALAPPDATA%\TubeQueue
+  %APPDATA%\TubeQueue
+
+Only download videos you own or have permission to save.
